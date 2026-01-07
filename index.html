@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Materias</title>
+
+<style>
+body{
+    margin:0;
+    font-family:"Times New Roman", Times, serif;
+    background:linear-gradient(135deg,#8fd3f4,#c77dff);
+}
+.btn-menu{
+    position:fixed;
+    top:20px;
+    left:20px;
+    padding:10px 20px;
+    border-radius:10px;
+    border:2px solid black;
+    background:#e6f2ff;
+    cursor:pointer;
+    z-index:1000;
+}
+marquee{
+    background:rgba(255,255,255,0.6);
+    padding:15px;
+}
+.materias{
+    text-align:center;
+    margin:30px 0;
+}
+.btn-materia{
+    padding:15px 25px;
+    margin:10px;
+    font-size:18px;
+    border-radius:12px;
+    border:2px solid black;
+    background:white;
+    cursor:pointer;
+}
+.materia{
+    width:80%;
+    margin:60px auto;
+    padding:30px;
+    border:4px solid black;
+    border-radius:15px;
+}
+.verde-rosa{
+    background:linear-gradient(135deg,#7CFC9A,#FF9AD5);
+}
+.naranja-amarillo{
+    background:linear-gradient(135deg,#FFA500,#FFD700);
+}
+.subtema{
+    width:100%;
+    padding:12px;
+    margin-top:15px;
+    font-size:16px;
+    border-radius:10px;
+    border:2px solid black;
+    background:white;
+    cursor:pointer;
+}
+.contenido{
+    margin-top:25px;
+}
+.cuadro{
+    margin-top:15px;
+    padding:15px;
+    border:3px solid black;
+    border-radius:12px;
+    background:white;
+}
+.cuadro img, iframe{
+    max-width:100%;
+    display:block;
+    margin:auto;
+}
+</style>
+
+<script>
+function irMenu(){
+    window.location.href="menu.html";
+}
+
+function mostrar(id, img, desc, ej, video){
+    let html = "";
+    if(video){
+        html += `
+        <div class="cuadro">
+            <iframe width="100%" height="315"
+            src="${video}"
+            frameborder="0"
+            allowfullscreen></iframe>
+        </div>`;
+    }
+
+    html += `
+    <div class="cuadro">
+        <img src="${img}">
+    </div>
+    <div class="cuadro">
+        <h3>Descripción</h3>
+        <p>${desc}</p>
+    </div>
+    <div class="cuadro">
+        <h3>Ejemplos</h3>
+        <ul>
+            <li>${ej[0]}</li>
+            <li>${ej[1]}</li>
+            <li>${ej[2]}</li>
+        </ul>
+    </div>`;
+
+    document.getElementById(id).innerHTML = html;
+}
+</script>
+</head>
+
+<body>
+
+<button class="btn-menu" onclick="irMenu()">Regresar al menú</button>
+
+<marquee><h1>Materias</h1></marquee>
+
+<div class="materias">
+    <a href="#frameworks"><button class="btn-materia">Frameworks</button></a>
+    <a href="#ingles"><button class="btn-materia">Inglés</button></a>
+    <a href="#matematicas"><button class="btn-materia">Matemáticas</button></a>
+    <a href="#humanidades"><button class="btn-materia">Humanidades</button></a>
+</div>
+
+<!-- FRAMEWORKS -->
+<div id="frameworks" class="materia verde-rosa">
+<h2>Frameworks</h2>
+
+<button class="subtema"
+onclick="mostrar('fw','flujo.jpg',
+'Los diagramas de flujo representan los pasos de un algoritmo.',
+['Inicio–Fin','Condiciones','Procesos'])">
+Diagramas de flujo
+</button>
+
+<button class="subtema"
+onclick="mostrar('fw','pseudocodigo.jpg',
+'El pseudocódigo describe algoritmos con lenguaje sencillo.',
+['Estructuras','Variables','Condiciones'],
+'https://www.youtube.com/embed/piXx6BLZ7P4')">
+Pseudocódigo
+</button>
+
+<button class="subtema"
+onclick="mostrar('fw','poo.jpg',
+'La programación orientada a objetos organiza el código.',
+['Clases','Objetos','Métodos'])">
+POO
+</button>
+
+<div id="fw" class="contenido"></div>
+</div>
+
+<!-- INGLÉS -->
+<div id="ingles" class="materia naranja-amarillo">
+<h2>Inglés</h2>
+
+<button class="subtema"
+onclick="mostrar('in','ingles_tiempos.jpg',
+'Los tiempos verbales indican cuándo ocurre una acción.',
+['Present Simple','Past Simple','Future'])">
+Tiempos verbales
+</button>
+
+<button class="subtema"
+onclick="mostrar('in','ingles_lectura.jpg',
+'La comprensión lectora permite entender textos.',
+['Ideas principales','Vocabulario','Contexto'])">
+Comprensión lectora
+</button>
+
+<button class="subtema"
+onclick="mostrar('in','comunes.jpg',
+'Los verbos comunes se usan diariamente.',
+['To be','To have','To go'],
+'https://www.youtube.com/embed/aH4JqDeDyrc')">
+Verbos comunes
+</button>
+
+<div id="in" class="contenido"></div>
+</div>
+
+<!-- MATEMÁTICAS -->
+<div id="matematicas" class="materia verde-rosa">
+<h2>Matemáticas</h2>
+
+<button class="subtema"
+onclick="mostrar('ma','calculo.jpg',
+'El cálculo estudia el cambio.',
+['Derivadas','Pendiente','Velocidad'])">
+Cálculo
+</button>
+
+<button class="subtema"
+onclick="mostrar('ma','algebra.jpg',
+'El álgebra usa letras y números.',
+['Ecuaciones','Sistemas','Expresiones'])">
+Álgebra
+</button>
+
+<button class="subtema"
+onclick="mostrar('ma','geometria.jpg',
+'La geometría analítica usa coordenadas.',
+['Plano cartesiano','Rectas','Circunferencias'],
+'https://www.youtube.com/embed/bFzmVxCmMmU')">
+Geometría analítica
+</button>
+
+<div id="ma" class="contenido"></div>
+</div>
+
+<!-- HUMANIDADES -->
+<div id="humanidades" class="materia naranja-amarillo">
+<h2>Humanidades</h2>
+
+<button class="subtema"
+onclick="mostrar('hu','tirania.jpg',
+'La tiranía es un gobierno injusto.',
+['Abuso de poder','Represión','Falta de libertad'],
+'https://www.youtube.com/embed/nJqBs4xQpRk')">
+Tiranía
+</button>
+
+<button class="subtema"
+onclick="mostrar('hu','contrato.jpg',
+'El contrato social explica el origen del Estado.',
+['Hobbes','Locke','Rousseau'],
+'https://www.youtube.com/embed/c4-TCW3BK0k')">
+Contrato social
+</button>
+
+<button class="subtema"
+onclick="mostrar('hu','filosofia.jpg',
+'La filosofía reflexiona sobre la existencia.',
+['Ética','Conocimiento','Razón'])">
+Filosofía
+</button>
+
+<button class="subtema"
+onclick="mostrar('hu','historia.jpg',
+'La historia estudia el pasado.',
+['Revoluciones','Guerras','Sociedades'])">
+Historia
+</button>
+
+<div id="hu" class="contenido"></div>
+</div>
+
+</body>
+</html>

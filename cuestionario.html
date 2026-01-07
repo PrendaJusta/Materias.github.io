@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Cuestionario: La Tiranía</title>
+
+<style>
+body{
+    font-family:"Times New Roman", Times, serif;
+    background:linear-gradient(135deg,#7CFC9A,#FF9AD5);
+    padding:40px;
+}
+
+.cuestionario{
+    background:white;
+    padding:30px;
+    border-radius:15px;
+    max-width:900px;
+    margin:auto;
+    box-shadow:0 15px 30px rgba(0,0,0,0.35);
+}
+
+h1{
+    text-align:center;
+}
+
+.pregunta{
+    margin-bottom:20px;
+    padding:15px;
+    border:2px solid black;
+    border-radius:10px;
+}
+
+.resultado{
+    margin-top:10px;
+    font-weight:bold;
+}
+
+.correcto{ color:green; }
+.incorrecto{ color:red; }
+
+button{
+    display:block;
+    margin:30px auto;
+    padding:12px 25px;
+    border-radius:10px;
+    border:2px solid black;
+    background:#e6f2ff;
+    cursor:pointer;
+}
+</style>
+</head>
+
+<body>
+
+<div class="cuestionario">
+<h1>Cuestionario: La Tiranía</h1>
+
+<form id="quiz">
+
+<!-- PREGUNTAS -->
+<div class="pregunta">
+<p>1. ¿Qué es la tiranía?</p>
+<input type="radio" name="q1" value="a"> Gobierno democrático<br>
+<input type="radio" name="q1" value="b"> Gobierno justo<br>
+<input type="radio" name="q1" value="c"> Gobierno ejercido por una sola persona con abuso de poder<br>
+<p id="r1" class="resultado"></p>
+</div>
+
+<div class="pregunta">
+<p>2. ¿Quién ejerce el poder en una tiranía?</p>
+<input type="radio" name="q2" value="a"> El pueblo<br>
+<input type="radio" name="q2" value="b"> Un tirano<br>
+<input type="radio" name="q2" value="c"> Un parlamento<br>
+<p id="r2" class="resultado"></p>
+</div>
+
+<div class="pregunta">
+<p>3. ¿Cómo se mantiene el poder en una tiranía?</p>
+<input type="radio" name="q3" value="a"> Elecciones libres<br>
+<input type="radio" name="q3" value="b"> Diálogo<br>
+<input type="radio" name="q3" value="c"> Represión y miedo<br>
+<p id="r3" class="resultado"></p>
+</div>
+
+<div class="pregunta">
+<p>4. ¿Qué derecho se ve más afectado?</p>
+<input type="radio" name="q4" value="a"> Libertad de expresión<br>
+<input type="radio" name="q4" value="b"> Derecho al deporte<br>
+<input type="radio" name="q4" value="c"> Derecho al descanso<br>
+<p id="r4" class="resultado"></p>
+</div>
+
+<div class="pregunta">
+<p>5. ¿Qué caracteriza a un tirano?</p>
+<input type="radio" name="q5" value="a"> Respeta leyes<br>
+<input type="radio" name="q5" value="b"> Abusa del poder<br>
+<input type="radio" name="q5" value="c"> Comparte decisiones<br>
+<p id="r5" class="resultado"></p>
+</div>
+
+<div class="pregunta">
+<p>6. ¿Qué papel juega el miedo?</p>
+<input type="radio" name="q6" value="a"> No influye<br>
+<input type="radio" name="q6" value="b"> Fortalece libertades<br>
+<input type="radio" name="q6" value="c"> Controla a la población<br>
+<p id="r6" class="resultado"></p>
+</div>
+
+<div class="pregunta">
+<p>7. ¿Qué sistema es lo opuesto a la tiranía?</p>
+<input type="radio" name="q7" value="a"> Democracia<br>
+<input type="radio" name="q7" value="b"> Monarquía absoluta<br>
+<input type="radio" name="q7" value="c"> Dictadura<br>
+<p id="r7" class="resultado"></p>
+</div>
+
+<div class="pregunta">
+<p>8. ¿Cómo se limita la participación ciudadana?</p>
+<input type="radio" name="q8" value="a"> Votaciones libres<br>
+<input type="radio" name="q8" value="b"> Censura y represión<br>
+<input type="radio" name="q8" value="c"> Opiniones abiertas<br>
+<p id="r8" class="resultado"></p>
+</div>
+
+<div class="pregunta">
+<p>9. ¿Qué se usa para manipular a la sociedad?</p>
+<input type="radio" name="q9" value="a"> Educación libre<br>
+<input type="radio" name="q9" value="b"> Debate público<br>
+<input type="radio" name="q9" value="c"> Propaganda<br>
+<p id="r9" class="resultado"></p>
+</div>
+
+<div class="pregunta">
+<p>10. ¿Qué valor se pierde en una tiranía?</p>
+<input type="radio" name="q10" value="a"> Libertad<br>
+<input type="radio" name="q10" value="b"> Respeto<br>
+<input type="radio" name="q10" value="c"> Solidaridad<br>
+<p id="r10" class="resultado"></p>
+</div>
+
+<div class="pregunta">
+<p>11. ¿Qué ocurre con las leyes?</p>
+<input type="radio" name="q11" value="a"> Se respetan<br>
+<input type="radio" name="q11" value="b"> Sirven al tirano<br>
+<input type="radio" name="q11" value="c"> Las decide el pueblo<br>
+<p id="r11" class="resultado"></p>
+</div>
+
+<div class="pregunta">
+<p>12. ¿Cómo se castiga la oposición?</p>
+<input type="radio" name="q12" value="a"> Diálogo<br>
+<input type="radio" name="q12" value="b"> Elecciones<br>
+<input type="radio" name="q12" value="c"> Represión<br>
+<p id="r12" class="resultado"></p>
+</div>
+
+<div class="pregunta">
+<p>13. ¿Qué tipo de poder existe?</p>
+<input type="radio" name="q13" value="a"> Absoluto<br>
+<input type="radio" name="q13" value="b"> Compartido<br>
+<input type="radio" name="q13" value="c"> Limitado<br>
+<p id="r13" class="resultado"></p>
+</div>
+
+<div class="pregunta">
+<p>14. ¿Qué pasa con la libertad de prensa?</p>
+<input type="radio" name="q14" value="a"> Es libre<br>
+<input type="radio" name="q14" value="b"> Es censurada<br>
+<input type="radio" name="q14" value="c"> Es neutral<br>
+<p id="r14" class="resultado"></p>
+</div>
+
+<div class="pregunta">
+<p>15. ¿Qué fomenta una tiranía?</p>
+<input type="radio" name="q15" value="a"> Igualdad<br>
+<input type="radio" name="q15" value="b"> Participación<br>
+<input type="radio" name="q15" value="c"> Miedo<br>
+<p id="r15" class="resultado"></p>
+</div>
+
+<div class="pregunta">
+<p>16. ¿Qué pasa con los derechos humanos?</p>
+<input type="radio" name="q16" value="a"> Se respetan<br>
+<input type="radio" name="q16" value="b"> Se ignoran<br>
+<input type="radio" name="q16" value="c"> Se amplían<br>
+<p id="r16" class="resultado"></p>
+</div>
+
+<div class="pregunta">
+<p>17. ¿Qué controla el tirano?</p>
+<input type="radio" name="q17" value="a"> Opiniones<br>
+<input type="radio" name="q17" value="b"> Información<br>
+<input type="radio" name="q17" value="c"> Educación libre<br>
+<p id="r17" class="resultado"></p>
+</div>
+
+<div class="pregunta">
+<p>18. ¿Qué provoca la tiranía?</p>
+<input type="radio" name="q18" value="a"> Bienestar<br>
+<input type="radio" name="q18" value="b"> Justicia<br>
+<input type="radio" name="q18" value="c"> Desigualdad<br>
+<p id="r18" class="resultado"></p>
+</div>
+
+<div class="pregunta">
+<p>19. ¿Cómo se elimina una tiranía?</p>
+<input type="radio" name="q19" value="a"> Participación ciudadana<br>
+<input type="radio" name="q19" value="b"> Represión<br>
+<input type="radio" name="q19" value="c"> Censura<br>
+<p id="r19" class="resultado"></p>
+</div>
+
+<div class="pregunta">
+<p>20. ¿Por qué es peligrosa la tiranía?</p>
+<input type="radio" name="q20" value="a"> Protege derechos<br>
+<input type="radio" name="q20" value="b"> Limita libertades<br>
+<input type="radio" name="q20" value="c"> Promueve igualdad<br>
+<p id="r20" class="resultado"></p>
+</div>
+
+<button type="button" onclick="corregir()">Enviar respuestas</button>
+<button type="button" onclick="window.location.href='index.html#humanidades'">
+Regresar a Humanidades
+</button>
+
+</form>
+</div>
+
+<script>
+const respuestas = {
+q1:"c",q2:"b",q3:"c",q4:"a",q5:"b",
+q6:"c",q7:"a",q8:"b",q9:"c",q10:"a",
+q11:"b",q12:"c",q13:"a",q14:"b",q15:"c",
+q16:"b",q17:"b",q18:"c",q19:"a",q20:"b"
+};
+
+const textoCorrecto = {
+q1:"Gobierno ejercido por una sola persona con abuso de poder",
+q2:"Un tirano",
+q3:"Represión y miedo",
+q4:"Libertad de expresión",
+q5:"Abuso del poder",
+q6:"Controlar a la población",
+q7:"Democracia",
+q8:"Censura y represión",
+q9:"Propaganda",
+q10:"Libertad",
+q11:"Sirven al tirano",
+q12:"Represión",
+q13:"Poder absoluto",
+q14:"Censura",
+q15:"Miedo",
+q16:"Se ignoran",
+q17:"Información",
+q18:"Desigualdad",
+q19:"Participación ciudadana",
+q20:"Limita libertades"
+};
+
+function corregir(){
+for(let i=1;i<=20;i++){
+    let opciones=document.getElementsByName("q"+i);
+    let seleccion="";
+    for(let o of opciones){ if(o.checked){ seleccion=o.value; } }
+    let r=document.getElementById("r"+i);
+    if(seleccion===respuestas["q"+i]){
+        r.innerHTML="✔ Correcto";
+        r.className="resultado correcto";
+    }else{
+        r.innerHTML="✘ Incorrecto. Respuesta correcta: "+textoCorrecto["q"+i];
+        r.className="resultado incorrecto";
+    }
+}
+}
+</script>
+
+</body>
+</html>
